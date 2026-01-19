@@ -2,7 +2,7 @@ module github.com/Lumerin-protocol/contracts-go/v3
 
 go 1.25.4
 
-require github.com/ethereum/go-ethereum v1.16.7
+require github.com/ethereum/go-ethereum v1.16.8
 
 require (
 	github.com/Microsoft/go-winio v0.6.2 // indirect
